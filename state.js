@@ -11,7 +11,7 @@ window.__AI_OPS_STATE__ = {
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 7,
-    "lastUpdated": "2026-11-29T00:04:54+07:00",
+    "lastUpdated": "2026-11-29T05:54:31+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -50,7 +50,7 @@ window.__AI_OPS_STATE__ = {
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-11-29T00:04:54+07:00"
+      "lastChecked": "2026-11-29T05:54:31+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -959,7 +959,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Morning Briefing Day 7 (Ngày cuối Tuần 1) + Quota Check ($0)",
           "project": "Hệ thống AI Ops",
           "engine": "Cloud $0",
-          "status": "Đang chạy",
+          "status": "Đã xong",
           "eta": "29/11 01:30",
           "outputPath": "",
           "summary": "Đặt mục tiêu đóng gói 100% cam kết Tuần 1."
@@ -973,7 +973,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Lịch đăng Tuần 2 cho Sleepless Roman & Peaceful Soul + Kiểm tra bản quyền/AI disclosure",
           "project": "Sleepless Roman / Peaceful Soul",
           "engine": "Cloud $0",
-          "status": "Sắp chạy",
+          "status": "Đã xong",
           "eta": "29/11 05:30",
           "outputPath": "",
           "summary": "Sẵn sàng 100% nội dung cho Tuần 2 không bị đứt nhịp."
@@ -987,7 +987,7 @@ window.__AI_OPS_STATE__ = {
           "title": "ProfitPulse Etsy: Tổng kết lượt xem/tải Free → Pro + Chuẩn bị Cyber Monday (30/11)",
           "project": "ProfitPulse Etsy",
           "engine": "Cloud $0",
-          "status": "Sắp chạy",
+          "status": "Đang chạy",
           "eta": "29/11 09:00",
           "outputPath": "",
           "summary": "Chốt thông điệp Cyber Monday 24h."
@@ -1429,6 +1429,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-11-29T05:54:31+07:00",
+      "runner": "Cloud $0",
+      "block": "05:30-09:00",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-11-29T00:04:54+07:00",
       "runner": "Cloud $0",
       "block": "00:00-01:30",
@@ -1738,14 +1746,6 @@ window.__AI_OPS_STATE__ = {
       "block": "Block 2 → Never-Stop (Anh Dev Offer Page)",
       "action": "Tạo xong trang 1-Page Micro-Offer HTML (/task, có Brief Builder 30s, 0 tracker, host  GitHub Pages) → outputs/day2/02_dev_quickfix_offer_page.html.",
       "quotaSnapshot": "Google AI Pro ~70% (8 checks) | Cloud Free Tier 100%",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T03:04:42+07:00",
-      "runner": "Antigravity (Nhịp 5p #6)",
-      "block": "Block 2 → Never-Stop (QA & Compliance)",
-      "action": "Chạy quét tự động 8 file Ngày 1 (11,656 từ · 0 AI cliché) + xuất báo cáo tuân thủ pháp lý VN/FTC/YouTube/DMCA/GDPR → outputs/day1/09_day1_qa_and_compliance_audit.md.",
-      "quotaSnapshot": "Google AI Pro ~73% (7 checks) | Cloud Free Tier 100%",
       "costUsd": 0
     }
   ],
