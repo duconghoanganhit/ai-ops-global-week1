@@ -10,8 +10,8 @@ window.__AI_OPS_STATE__ = {
     "targetMarket": "US / UK / CA / AU (English · USD)",
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
-    "currentDay": 7,
-    "lastUpdated": "2026-11-29T19:27:34+07:00",
+    "currentDay": 1,
+    "lastUpdated": "2026-11-30T03:48:04+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -42,15 +42,15 @@ window.__AI_OPS_STATE__ = {
       "provider": "Gemini API Free Tier + GitHub Actions",
       "primaryModel": "gemini-3.8-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "requestsUsedToday": 1,
+      "requestsUsedToday": 0,
       "dailySoftCap": 150,
-      "tokensUsedToday": 965,
+      "tokensUsedToday": 0,
       "tokenSoftCap": 800000,
-      "remainingPct": 99,
+      "remainingPct": 100,
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
-      "status": "Đang chạy tốt (gemini-3.5-flash-lite)",
-      "lastChecked": "2026-11-29T19:27:34+07:00"
+      "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
+      "lastChecked": "2026-11-30T03:48:04+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -253,7 +253,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Sleepless Roman Ep 02 Full Blueprint + Peaceful Soul Outreach Batch",
           "project": "Sleepless Roman History / Peaceful Soul",
           "engine": "Antigravity",
-          "status": "Đã xong",
+          "status": "Đang chạy",
           "eta": "05:30 VN",
           "outputPath": "outputs/day1/08_sleepless_roman_ep03_full_script.md",
           "summary": "ĐÃ XONG CẢ TẬP 2 (1,820 từ) & TẬP 3 FULL SCRIPT (1,860 từ + SEO + 10 Prompt ảnh) cho Sleepless Roman History. Tiếp: QA tuân thủ pháp lý/ngôn ngữ bản địa Day 1."
@@ -309,7 +309,7 @@ window.__AI_OPS_STATE__ = {
           "title": "QA ngôn ngữ bản địa US + Kiểm tra tuân thủ FTC/YouTube + Nghiên cứu ngách",
           "project": "Toàn hệ thống",
           "engine": "Cloud $0",
-          "status": "Đang chạy",
+          "status": "Sắp chạy",
           "eta": "18:30 VN",
           "outputPath": "outputs/day3/07_reusable_prompt_library_week2.md",
           "summary": "Đã xong kiểm toán QA, tối giản Dashboard giảm >75% chữ & xuất Thư viện 6 Prompt chuẩn tái sử dụng tiết kiệm 35% token."
@@ -1430,6 +1430,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-11-30T03:48:04+07:00",
+      "runner": "Cloud $0",
+      "block": "01:30-05:30",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-11-29T19:27:34+07:00",
       "runner": "Cloud $0 (gemini-3.5-flash-lite)",
       "block": "18:30-20:00",
@@ -1739,14 +1747,6 @@ window.__AI_OPS_STATE__ = {
       "block": "Block 2 (01:30–05:30)",
       "action": "Xuất bộ săn 15 kênh US mục tiêu + 3 mẫu email 4 dòng theo từng góc độ + đề xuất nâng cấp  → /tháng cho Peaceful Soul → outputs/day2/03_peaceful_soul_outreach_and_retainer_kit.md.",
       "quotaSnapshot": "Google AI Pro ~60% (11 checks) | Cloud Free Tier 100%",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T03:20:30+07:00",
-      "runner": "Antigravity (Nhịp 5p #9)",
-      "block": "Tối giản Dashboard + Block 2",
-      "action": "Tối giản dashboard.html giảm ~65% chữ hiển thị (1 dòng/block, ẩn chi tiết vào click) + đóng gói ProfitPulse Web Demo vào demo/profitpulse.html để host vĩnh viễn .",
-      "quotaSnapshot": "Google AI Pro ~63% (10 checks) | Cloud Free Tier 100%",
       "costUsd": 0
     }
   ],
