@@ -10,7 +10,7 @@
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 7,
-    "lastUpdated": "2026-11-29T10:28:54+07:00",
+    "lastUpdated": "2026-11-29T19:27:34+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -41,15 +41,15 @@
       "provider": "Gemini API Free Tier + GitHub Actions",
       "primaryModel": "gemini-3.8-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "requestsUsedToday": 0,
+      "requestsUsedToday": 1,
       "dailySoftCap": 150,
-      "tokensUsedToday": 0,
+      "tokensUsedToday": 965,
       "tokenSoftCap": 800000,
-      "remainingPct": 100,
+      "remainingPct": 99,
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
-      "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-11-29T10:28:54+07:00"
+      "status": "Đang chạy tốt (gemini-3.5-flash-lite)",
+      "lastChecked": "2026-11-29T19:27:34+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -1000,7 +1000,7 @@
           "title": "Faith & Peace Kit: Rà soát hiệu suất Pin & chuẩn hóa bộ lịch Tuần 2",
           "project": "Faith & Peace 5-Day Kit",
           "engine": "Cloud $0",
-          "status": "Đang chạy",
+          "status": "Đã xong",
           "eta": "29/11 12:00",
           "outputPath": "",
           "summary": "Nhân bản các định dạng Pin có lượt lưu cao."
@@ -1014,7 +1014,7 @@
           "title": "Anh Dev Quick-Fix: Chốt danh sách khách tiềm năng Cyber Week + Portfolio update",
           "project": "Anh Dev Quick-Fix USD",
           "engine": "Antigravity",
-          "status": "Sắp chạy",
+          "status": "Đã xong",
           "eta": "29/11 15:00",
           "outputPath": "",
           "summary": "Cập nhật kết quả thật từ tuần Black Friday."
@@ -1028,7 +1028,7 @@
           "title": "Báo cáo tổng kết Tuần 1 (Tài sản thật, Doanh thu USD, Cắt bỏ dự án yếu)",
           "project": "Toàn hệ thống",
           "engine": "Antigravity",
-          "status": "Sắp chạy",
+          "status": "Đã xong",
           "eta": "29/11 18:30",
           "outputPath": "",
           "summary": "Áp dụng luật 80/20: giữ và nhân đôi 2 kênh hiệu quả nhất cho Tuần 2."
@@ -1042,9 +1042,9 @@
           "title": "Weekly Review Tuần 1 + Lên lịch Tuần 2 + Đề xuất ngân sách (nếu có ROI chứng minh)",
           "project": "Hệ thống AI Ops",
           "engine": "Antigravity",
-          "status": "Sắp chạy",
+          "status": "Đang chạy",
           "eta": "29/11 20:00",
-          "outputPath": "",
+          "outputPath": "outputs/day7/99_daily_review_day7.md",
           "summary": "Đóng tuần 1 gọn gàng, dừng hoàn toàn lúc 20:00."
         },
         {
@@ -1411,7 +1411,8 @@
       "outputs/day4/07_anh_dev_bf_comment_to_paid_playbook.md — Sửa Lỗi Web ($50) — Kịch Bản Biến Comment/Audit Miễn Phí Thành Đơn $50–$99 Trong 5 Phút (Black Friday)",
       "outputs/day4/06_faith_peace_payhip_listings_and_advent_pins.md — Sổ In Gia Đình PDF ($4/$5/$12) — Bộ Mô Tả Payhip Sẵn Dán + 10 Pin Pinterest Mùa Advent/Giáng Sinh",
       "outputs/day5/01_profitpulse_week2_organic_traffic_pack.md — File Tính Lãi Etsy ($27) — Động Cơ Traffic Tuần 2 (5 Câu Trả Lời Reddit/Quora Không Spam + 5 Hook Video Ngắn)",
-      "outputs/day4/99_daily_review_day4.md — Daily Review — Day 4 (2026-11-26)"
+      "outputs/day4/99_daily_review_day4.md — Daily Review — Day 4 (2026-11-26)",
+      "outputs/day7/99_daily_review_day7.md — Daily Review — Day 7 (2026-11-29)"
     ],
     "usdReadiness": {
       "sleeplessRoman": "90% sẵn sàng phát hành (Tập 1 MP4 533MB đã xong, chờ upload; Tập 2 đã viết xong 100%)",
@@ -1427,6 +1428,14 @@
     "adjustmentsForTomorrow": "Ngay sau khi mở khóa Cloud $0 và các tài khoản, dồn 70% lực phân phối vào 2 kênh tạo tín hiệu USD sớm nhất trong 48h đầu (Peaceful Soul $99 + Anh Dev $50 / ProfitPulse $27)."
   },
   "heartbeatLog": [
+    {
+      "time": "2026-11-29T19:27:34+07:00",
+      "runner": "Cloud $0 (gemini-3.5-flash-lite)",
+      "block": "18:30-20:00",
+      "action": "Hoàn tất tự động: Daily Review — Day 7 (2026-11-29) → outputs/day7/99_daily_review_day7.md (965 tokens).",
+      "quotaSnapshot": "Cloud 99% (1/150 req)",
+      "costUsd": 0
+    },
     {
       "time": "2026-11-29T10:28:54+07:00",
       "runner": "Cloud $0",
@@ -1737,14 +1746,6 @@
       "block": "Tối giản Dashboard + Block 2",
       "action": "Tối giản dashboard.html giảm ~65% chữ hiển thị (1 dòng/block, ẩn chi tiết vào click) + đóng gói ProfitPulse Web Demo vào demo/profitpulse.html để host vĩnh viễn .",
       "quotaSnapshot": "Google AI Pro ~63% (10 checks) | Cloud Free Tier 100%",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T03:15:10+07:00",
-      "runner": "Antigravity (Nhịp 5p #8)",
-      "block": "Block 2 (01:30–05:30)",
-      "action": "Xuất trọn bộ Blueprint Tập 4 Sleepless Roman History (Roman Grain Ship 125 AD · ~1,820 từ + 10 prompt ảnh + SEO) → outputs/day2/01_sleepless_roman_ep04_blueprint.md; nạp 4 task tiếp theo vào cloudQueue.",
-      "quotaSnapshot": "Google AI Pro ~66% (9 checks) | Cloud Free Tier 100%",
       "costUsd": 0
     }
   ],
