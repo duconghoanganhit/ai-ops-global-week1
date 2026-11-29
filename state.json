@@ -10,7 +10,7 @@
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 7,
-    "lastUpdated": "2026-11-29T05:54:31+07:00",
+    "lastUpdated": "2026-11-29T10:28:54+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -49,7 +49,7 @@
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-11-29T05:54:31+07:00"
+      "lastChecked": "2026-11-29T10:28:54+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -986,7 +986,7 @@
           "title": "ProfitPulse Etsy: Tổng kết lượt xem/tải Free → Pro + Chuẩn bị Cyber Monday (30/11)",
           "project": "ProfitPulse Etsy",
           "engine": "Cloud $0",
-          "status": "Đang chạy",
+          "status": "Đã xong",
           "eta": "29/11 09:00",
           "outputPath": "",
           "summary": "Chốt thông điệp Cyber Monday 24h."
@@ -1000,7 +1000,7 @@
           "title": "Faith & Peace Kit: Rà soát hiệu suất Pin & chuẩn hóa bộ lịch Tuần 2",
           "project": "Faith & Peace 5-Day Kit",
           "engine": "Cloud $0",
-          "status": "Sắp chạy",
+          "status": "Đang chạy",
           "eta": "29/11 12:00",
           "outputPath": "",
           "summary": "Nhân bản các định dạng Pin có lượt lưu cao."
@@ -1428,6 +1428,14 @@
   },
   "heartbeatLog": [
     {
+      "time": "2026-11-29T10:28:54+07:00",
+      "runner": "Cloud $0",
+      "block": "09:00-12:00",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-11-29T05:54:31+07:00",
       "runner": "Cloud $0",
       "block": "05:30-09:00",
@@ -1737,14 +1745,6 @@
       "block": "Block 2 (01:30–05:30)",
       "action": "Xuất trọn bộ Blueprint Tập 4 Sleepless Roman History (Roman Grain Ship 125 AD · ~1,820 từ + 10 prompt ảnh + SEO) → outputs/day2/01_sleepless_roman_ep04_blueprint.md; nạp 4 task tiếp theo vào cloudQueue.",
       "quotaSnapshot": "Google AI Pro ~66% (9 checks) | Cloud Free Tier 100%",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T03:09:48+07:00",
-      "runner": "Antigravity (Nhịp 5p #7)",
-      "block": "Block 2 → Never-Stop (Anh Dev Offer Page)",
-      "action": "Tạo xong trang 1-Page Micro-Offer HTML (/task, có Brief Builder 30s, 0 tracker, host  GitHub Pages) → outputs/day2/02_dev_quickfix_offer_page.html.",
-      "quotaSnapshot": "Google AI Pro ~70% (8 checks) | Cloud Free Tier 100%",
       "costUsd": 0
     }
   ],
