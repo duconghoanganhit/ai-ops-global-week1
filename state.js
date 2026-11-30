@@ -11,7 +11,7 @@ window.__AI_OPS_STATE__ = {
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-11-30T03:48:04+07:00",
+    "lastUpdated": "2026-11-30T09:26:07+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -50,7 +50,7 @@ window.__AI_OPS_STATE__ = {
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-11-30T03:48:04+07:00"
+      "lastChecked": "2026-11-30T09:26:07+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -253,7 +253,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Sleepless Roman Ep 02 Full Blueprint + Peaceful Soul Outreach Batch",
           "project": "Sleepless Roman History / Peaceful Soul",
           "engine": "Antigravity",
-          "status": "Đang chạy",
+          "status": "Đã xong",
           "eta": "05:30 VN",
           "outputPath": "outputs/day1/08_sleepless_roman_ep03_full_script.md",
           "summary": "ĐÃ XONG CẢ TẬP 2 (1,820 từ) & TẬP 3 FULL SCRIPT (1,860 từ + SEO + 10 Prompt ảnh) cho Sleepless Roman History. Tiếp: QA tuân thủ pháp lý/ngôn ngữ bản địa Day 1."
@@ -281,7 +281,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Faith & Peace Kit: Lịch 7 ngày Pinterest/Shorts + Copy bán Bundle $12",
           "project": "Faith & Peace 5-Day Kit",
           "engine": "Cloud $0",
-          "status": "Đã xong",
+          "status": "Đang chạy",
           "eta": "12:00 VN",
           "outputPath": "outputs/day1/06_faith_peace_7day_calendar_and_bundle.md",
           "summary": "Đã hoàn thành sớm (Never-Stop): Lịch 7 ngày Pinterest/Shorts chuẩn văn hóa Mỹ + Trang bán gói Bundle  (tăng AOV gấp 3)."
@@ -1430,6 +1430,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-11-30T09:26:07+07:00",
+      "runner": "Cloud $0",
+      "block": "09:00-12:00",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-11-30T03:48:04+07:00",
       "runner": "Cloud $0",
       "block": "01:30-05:30",
@@ -1739,14 +1747,6 @@ window.__AI_OPS_STATE__ = {
       "block": "Block 2 + Kích hoạt Cloud ",
       "action": "Xuất 3 kịch bản YouTube Shorts 45s cho Sleepless Roman → outputs/day3/01_sleepless_roman_3_shorts_scripts.md; đang gắn GEMINI_API_KEY & Pages lên GitHub.",
       "quotaSnapshot": "Google AI Pro ~57% (12 checks) | Cloud Free Tier 100%",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T03:24:35+07:00",
-      "runner": "Antigravity (Nhịp 5p #10)",
-      "block": "Block 2 (01:30–05:30)",
-      "action": "Xuất bộ săn 15 kênh US mục tiêu + 3 mẫu email 4 dòng theo từng góc độ + đề xuất nâng cấp  → /tháng cho Peaceful Soul → outputs/day2/03_peaceful_soul_outreach_and_retainer_kit.md.",
-      "quotaSnapshot": "Google AI Pro ~60% (11 checks) | Cloud Free Tier 100%",
       "costUsd": 0
     }
   ],
