@@ -11,7 +11,7 @@ window.__AI_OPS_STATE__ = {
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-11-30T19:03:55+07:00",
+    "lastUpdated": "2026-12-01T09:53:21+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -50,7 +50,7 @@ window.__AI_OPS_STATE__ = {
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-11-30T19:03:55+07:00"
+      "lastChecked": "2026-12-01T09:53:21+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -281,7 +281,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Faith & Peace Kit: Lịch 7 ngày Pinterest/Shorts + Copy bán Bundle $12",
           "project": "Faith & Peace 5-Day Kit",
           "engine": "Cloud $0",
-          "status": "Đã xong",
+          "status": "Đang chạy",
           "eta": "12:00 VN",
           "outputPath": "outputs/day1/06_faith_peace_7day_calendar_and_bundle.md",
           "summary": "Đã hoàn thành sớm (Never-Stop): Lịch 7 ngày Pinterest/Shorts chuẩn văn hóa Mỹ + Trang bán gói Bundle  (tăng AOV gấp 3)."
@@ -323,7 +323,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Lượng giá Day 1 + Cập nhật ETA/Quota + Chốt prompt Day 2",
           "project": "Hệ thống AI Ops",
           "engine": "Cloud $0",
-          "status": "Đang chạy",
+          "status": "Sắp chạy",
           "eta": "20:00 VN",
           "outputPath": "outputs/day1/99_daily_review_day1.md",
           "summary": "Đã chuẩn bị sẵn bản Lượng giá Ngày 1 + Briefing Ngày 2 ($0) tại outputs/day1/99_daily_review_day1.md; sẽ chốt số liệu cuối lúc 18:30."
@@ -1430,6 +1430,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-01T09:53:21+07:00",
+      "runner": "Cloud $0",
+      "block": "09:00-12:00",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-11-30T19:03:55+07:00",
       "runner": "Cloud $0",
       "block": "18:30-20:00",
@@ -1739,14 +1747,6 @@ window.__AI_OPS_STATE__ = {
       "block": "Block 2 + Deploy Cloud ",
       "action": "Tạo trang Lead Magnet in PDF 1 trang Thanksgiving & December Peace Reset → outputs/day3/02_thanksgiving_advent_peace_sheet.html; trình duyệt đang hoàn tất chạy thử Cloud  trên GitHub Actions.",
       "quotaSnapshot": "Google AI Pro ~53% (13 checks) | Cloud Free Tier 100%",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T03:31:20+07:00",
-      "runner": "Antigravity",
-      "block": "Cloud  Activation",
-      "action": "Đã tạo repo duconghoanganhit/ai-ops-global-week1, gắn Secret GEMINI_API_KEY, bật GitHub Pages (Actions) và đang đẩy bộ file lên Cloud.",
-      "quotaSnapshot": "Google AI Pro ~55% | Cloud Free Tier 100% (Active)",
       "costUsd": 0
     }
   ],
