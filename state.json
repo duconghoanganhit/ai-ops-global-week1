@@ -10,7 +10,7 @@
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-12-01T09:53:21+07:00",
+    "lastUpdated": "2026-12-02T03:24:53+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -49,7 +49,7 @@
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-12-01T09:53:21+07:00"
+      "lastChecked": "2026-12-02T03:24:53+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -252,7 +252,7 @@
           "title": "Sleepless Roman Ep 02 Full Blueprint + Peaceful Soul Outreach Batch",
           "project": "Sleepless Roman History / Peaceful Soul",
           "engine": "Antigravity",
-          "status": "Đã xong",
+          "status": "Đang chạy",
           "eta": "05:30 VN",
           "outputPath": "outputs/day1/08_sleepless_roman_ep03_full_script.md",
           "summary": "ĐÃ XONG CẢ TẬP 2 (1,820 từ) & TẬP 3 FULL SCRIPT (1,860 từ + SEO + 10 Prompt ảnh) cho Sleepless Roman History. Tiếp: QA tuân thủ pháp lý/ngôn ngữ bản địa Day 1."
@@ -280,7 +280,7 @@
           "title": "Faith & Peace Kit: Lịch 7 ngày Pinterest/Shorts + Copy bán Bundle $12",
           "project": "Faith & Peace 5-Day Kit",
           "engine": "Cloud $0",
-          "status": "Đang chạy",
+          "status": "Sắp chạy",
           "eta": "12:00 VN",
           "outputPath": "outputs/day1/06_faith_peace_7day_calendar_and_bundle.md",
           "summary": "Đã hoàn thành sớm (Never-Stop): Lịch 7 ngày Pinterest/Shorts chuẩn văn hóa Mỹ + Trang bán gói Bundle  (tăng AOV gấp 3)."
@@ -1429,6 +1429,14 @@
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-02T03:24:53+07:00",
+      "runner": "Cloud $0",
+      "block": "01:30-05:30",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-12-01T09:53:21+07:00",
       "runner": "Cloud $0",
       "block": "09:00-12:00",
@@ -1738,14 +1746,6 @@
       "block": "Handoff",
       "action": "Đã tắt lịch báo cáo 5 phút để bảo toàn quota Google AI Pro, xuất note sáng mai MAI_LAM_NHANH.md; Cloud  trên GitHub Actions đang chạy run #45067362269.",
       "quotaSnapshot": "Google AI Pro ~52% | Cloud Free Tier Active",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T03:34:35+07:00",
-      "runner": "Antigravity (Nhịp 5p #12)",
-      "block": "Block 2 + Deploy Cloud ",
-      "action": "Tạo trang Lead Magnet in PDF 1 trang Thanksgiving & December Peace Reset → outputs/day3/02_thanksgiving_advent_peace_sheet.html; trình duyệt đang hoàn tất chạy thử Cloud  trên GitHub Actions.",
-      "quotaSnapshot": "Google AI Pro ~53% (13 checks) | Cloud Free Tier 100%",
       "costUsd": 0
     }
   ],
