@@ -11,7 +11,7 @@ window.__AI_OPS_STATE__ = {
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-12-02T03:24:53+07:00",
+    "lastUpdated": "2026-12-04T01:37:12+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -50,7 +50,7 @@ window.__AI_OPS_STATE__ = {
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-12-02T03:24:53+07:00"
+      "lastChecked": "2026-12-04T01:37:12+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -1430,6 +1430,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-04T01:37:12+07:00",
+      "runner": "Cloud $0",
+      "block": "01:30-05:30",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-12-02T03:24:53+07:00",
       "runner": "Cloud $0",
       "block": "01:30-05:30",
@@ -1739,14 +1747,6 @@ window.__AI_OPS_STATE__ = {
       "block": "Block 5 (12:00–15:00)",
       "action": "Khởi động lại lịch tự động 20h, xuất gói phân phối Black Friday + SOP 60p Anh Dev (/task), nạp 6 task mới vào cloudQueue và đẩy bản vá Cloud  (chống 503/429) lên GitHub.",
       "quotaSnapshot": "Google AI Pro ~88% (sau nghỉ) | Cloud Free Tier Đang đồng bộ bản vá",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T03:37:25+07:00",
-      "runner": "Antigravity",
-      "block": "Handoff",
-      "action": "Đã tắt lịch báo cáo 5 phút để bảo toàn quota Google AI Pro, xuất note sáng mai MAI_LAM_NHANH.md; Cloud  trên GitHub Actions đang chạy run #45067362269.",
-      "quotaSnapshot": "Google AI Pro ~52% | Cloud Free Tier Active",
       "costUsd": 0
     }
   ],
