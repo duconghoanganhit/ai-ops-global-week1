@@ -10,7 +10,7 @@
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-12-05T01:41:16+07:00",
+    "lastUpdated": "2026-12-05T08:31:50+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -49,7 +49,7 @@
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-12-05T01:41:16+07:00"
+      "lastChecked": "2026-12-05T08:31:50+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -252,7 +252,7 @@
           "title": "Sleepless Roman Ep 02 Full Blueprint + Peaceful Soul Outreach Batch",
           "project": "Sleepless Roman History / Peaceful Soul",
           "engine": "Antigravity",
-          "status": "Đang chạy",
+          "status": "Đã xong",
           "eta": "05:30 VN",
           "outputPath": "outputs/day1/08_sleepless_roman_ep03_full_script.md",
           "summary": "ĐÃ XONG CẢ TẬP 2 (1,820 từ) & TẬP 3 FULL SCRIPT (1,860 từ + SEO + 10 Prompt ảnh) cho Sleepless Roman History. Tiếp: QA tuân thủ pháp lý/ngôn ngữ bản địa Day 1."
@@ -266,7 +266,7 @@
           "title": "ProfitPulse Etsy: Bộ bài kéo traffic Ngày 1–3 + Chuẩn hóa Web Demo $0",
           "project": "ProfitPulse Etsy",
           "engine": "Cloud $0",
-          "status": "Đã xong",
+          "status": "Đang chạy",
           "eta": "09:00 VN",
           "outputPath": "outputs/day1/05_profitpulse_pinterest_and_email_funnel.md",
           "summary": "Đã hoàn thành sớm (Never-Stop): 5 bộ Pinterest Pin copy + 3 Email Workflow Gumroad UPGRADE20 sẵn sàng copy-paste."
@@ -1429,6 +1429,14 @@
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-05T08:31:50+07:00",
+      "runner": "Cloud $0",
+      "block": "05:30-09:00",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-12-05T01:41:16+07:00",
       "runner": "Cloud $0",
       "block": "01:30-05:30",
@@ -1738,14 +1746,6 @@
       "block": "Block 6 (15:00–18:30)",
       "action": "Chuyển sang Block 6 (15:00–18:30), xuất 7 bộ SEO Video 1 giờ tháng 12 cho Peaceful Soul → outputs/day3/04_peaceful_soul_7_december_uploads.md; Cloud  đang commit & chạy workflow GitHub Actions.",
       "quotaSnapshot": "Google AI Pro ~79% | Cloud Free Tier Đang chạy workflow",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T14:54:20+07:00",
-      "runner": "Antigravity (Chiều #2)",
-      "block": "Block 5 (12:00–15:00)",
-      "action": "Xuất bảng phân tích biên lợi nhuận Black Friday Etsy (Offsite Ads 15%) + 3 bài đăng cộng đồng chuẩn luật → outputs/day2/05_profitpulse_black_friday_margin_guide.md.",
-      "quotaSnapshot": "Google AI Pro ~82% | Cloud Free Tier chờ bấm Approve upload",
       "costUsd": 0
     }
   ],
