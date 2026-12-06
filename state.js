@@ -11,7 +11,7 @@ window.__AI_OPS_STATE__ = {
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-12-06T07:46:03+07:00",
+    "lastUpdated": "2026-12-06T15:31:15+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -50,7 +50,7 @@ window.__AI_OPS_STATE__ = {
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-12-06T07:46:03+07:00"
+      "lastChecked": "2026-12-06T15:31:15+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -267,7 +267,7 @@ window.__AI_OPS_STATE__ = {
           "title": "ProfitPulse Etsy: Bộ bài kéo traffic Ngày 1–3 + Chuẩn hóa Web Demo $0",
           "project": "ProfitPulse Etsy",
           "engine": "Cloud $0",
-          "status": "Đang chạy",
+          "status": "Đã xong",
           "eta": "09:00 VN",
           "outputPath": "outputs/day1/05_profitpulse_pinterest_and_email_funnel.md",
           "summary": "Đã hoàn thành sớm (Never-Stop): 5 bộ Pinterest Pin copy + 3 Email Workflow Gumroad UPGRADE20 sẵn sàng copy-paste."
@@ -309,7 +309,7 @@ window.__AI_OPS_STATE__ = {
           "title": "QA ngôn ngữ bản địa US + Kiểm tra tuân thủ FTC/YouTube + Nghiên cứu ngách",
           "project": "Toàn hệ thống",
           "engine": "Cloud $0",
-          "status": "Sắp chạy",
+          "status": "Đang chạy",
           "eta": "18:30 VN",
           "outputPath": "outputs/day3/07_reusable_prompt_library_week2.md",
           "summary": "Đã xong kiểm toán QA, tối giản Dashboard giảm >75% chữ & xuất Thư viện 6 Prompt chuẩn tái sử dụng tiết kiệm 35% token."
@@ -1430,6 +1430,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-06T15:31:15+07:00",
+      "runner": "Cloud $0",
+      "block": "15:00-18:30",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-12-06T07:46:03+07:00",
       "runner": "Cloud $0",
       "block": "05:30-09:00",
@@ -1739,14 +1747,6 @@ window.__AI_OPS_STATE__ = {
       "block": "Block 6 (15:00–18:30)",
       "action": "Xuất bản hoàn chỉnh file in PDF 10 trang sẵn bán () cho sản phẩm #05 25-Day Calm Advent & Christmas Peace Pack → outputs/day3/06_25day_calm_advent_printable_pack.html.",
       "quotaSnapshot": "Google AI Pro ~68% | Cloud  LIVE (1/150 req)",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T15:24:42+07:00",
-      "runner": "Antigravity (Chiều #5)",
-      "block": "Block 6 (15:00–18:30)",
-      "action": "Xuất trọn bộ Blueprint Tập 5 Sleepless Roman History (Roman Bakery 105 AD · ~1,810 từ + 10 Prompt ảnh + SEO) → outputs/day3/03_sleepless_roman_ep05_blueprint.md.",
-      "quotaSnapshot": "Google AI Pro ~72% | Cloud  LIVE (1/150 req)",
       "costUsd": 0
     }
   ],
