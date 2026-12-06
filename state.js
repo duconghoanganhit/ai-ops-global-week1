@@ -11,7 +11,7 @@ window.__AI_OPS_STATE__ = {
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-12-07T00:38:46+07:00",
+    "lastUpdated": "2026-12-07T06:53:50+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -50,7 +50,7 @@ window.__AI_OPS_STATE__ = {
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-12-07T00:38:46+07:00"
+      "lastChecked": "2026-12-07T06:53:50+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -239,7 +239,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Morning Briefing Day 1 + Dựng bộ khung 20h + Kiểm tra Quota",
           "project": "Hệ thống AI Ops",
           "engine": "Antigravity",
-          "status": "Đang chạy",
+          "status": "Đã xong",
           "eta": "01:30 VN (Đã xong)",
           "outputPath": "outputs/day1/01_morning_briefing_day1.md",
           "summary": "Hoàn tất state.json, dashboard.html, Cloud $0 runner, Morning Briefing ($0 chi phí)."
@@ -267,7 +267,7 @@ window.__AI_OPS_STATE__ = {
           "title": "ProfitPulse Etsy: Bộ bài kéo traffic Ngày 1–3 + Chuẩn hóa Web Demo $0",
           "project": "ProfitPulse Etsy",
           "engine": "Cloud $0",
-          "status": "Đã xong",
+          "status": "Đang chạy",
           "eta": "09:00 VN",
           "outputPath": "outputs/day1/05_profitpulse_pinterest_and_email_funnel.md",
           "summary": "Đã hoàn thành sớm (Never-Stop): 5 bộ Pinterest Pin copy + 3 Email Workflow Gumroad UPGRADE20 sẵn sàng copy-paste."
@@ -1430,6 +1430,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-07T06:53:50+07:00",
+      "runner": "Cloud $0",
+      "block": "05:30-09:00",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-12-07T00:38:46+07:00",
       "runner": "Cloud $0",
       "block": "00:00-01:30",
@@ -1739,14 +1747,6 @@ window.__AI_OPS_STATE__ = {
       "block": "Block 6 (15:00–18:30)",
       "action": "Đổi tên 5 dự án sang tiếng Việt dễ hiểu trên toàn bộ Dashboard/state.json + xuất bản nháp Daily Review Day 1 & Briefing Day 2 → outputs/day1/99_daily_review_day1.md.",
       "quotaSnapshot": "Google AI Pro ~62% | Cloud $0 LIVE (1/150 req)",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T15:54:10+07:00",
-      "runner": "Antigravity (Chiều #7)",
-      "block": "Block 6 (15:00–18:30)",
-      "action": "Xuất Thư viện 6 Prompt tối giản chuẩn bản địa (tiết kiệm ~35% token cho Cloud  & Pro) → outputs/day3/07_reusable_prompt_library_week2.md.",
-      "quotaSnapshot": "Google AI Pro ~65% | Cloud  LIVE (1/150 req)",
       "costUsd": 0
     }
   ],
