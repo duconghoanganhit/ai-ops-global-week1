@@ -11,7 +11,7 @@ window.__AI_OPS_STATE__ = {
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-12-07T13:07:39+07:00",
+    "lastUpdated": "2026-12-08T03:01:38+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -50,7 +50,7 @@ window.__AI_OPS_STATE__ = {
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-12-07T13:07:39+07:00"
+      "lastChecked": "2026-12-08T03:01:38+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -253,7 +253,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Sleepless Roman Ep 02 Full Blueprint + Peaceful Soul Outreach Batch",
           "project": "Sleepless Roman History / Peaceful Soul",
           "engine": "Antigravity",
-          "status": "Đã xong",
+          "status": "Đang chạy",
           "eta": "05:30 VN",
           "outputPath": "outputs/day1/08_sleepless_roman_ep03_full_script.md",
           "summary": "ĐÃ XONG CẢ TẬP 2 (1,820 từ) & TẬP 3 FULL SCRIPT (1,860 từ + SEO + 10 Prompt ảnh) cho Sleepless Roman History. Tiếp: QA tuân thủ pháp lý/ngôn ngữ bản địa Day 1."
@@ -295,7 +295,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Anh Dev Quick-Fix: Checklist Audit Shopify 3p + Gói DM Black Friday",
           "project": "Anh Dev Quick-Fix USD",
           "engine": "Antigravity",
-          "status": "Đang chạy",
+          "status": "Sắp chạy",
           "eta": "15:00 VN",
           "outputPath": "outputs/day1/10_dev_black_friday_outreach_and_audit_samples.md",
           "summary": "Đang chạy Block 5: Đã xuất 3 bài LinkedIn/X/IndieHackers + 3 micro-case + SOP giao việc 60 phút chốt ; đồng bộ bản vá Cloud  lên GitHub."
@@ -1430,6 +1430,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-08T03:01:38+07:00",
+      "runner": "Cloud $0",
+      "block": "01:30-05:30",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-12-07T13:07:39+07:00",
       "runner": "Cloud $0",
       "block": "12:00-15:00",
@@ -1739,14 +1747,6 @@ window.__AI_OPS_STATE__ = {
       "block": "Block 6 (15:00–18:30)",
       "action": "User xác nhận ĐÃ ĐĂNG Tập 1 YouTube Sử Ngủ! Gỡ sạch 100% việc Khẩn cấp (0 Khẩn), chốt 100% kho Tuần 1, xuất Master Launch Checklist 14p & nạp thêm 4 task sản xuất Tập 2/6 + Cyber Monday.",
       "quotaSnapshot": "Google AI Pro ~57% | Cloud $0 LIVE (1/150 req)",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T16:04:30+07:00",
-      "runner": "Antigravity (Chiều #9)",
-      "block": "Block 6 (15:00–18:30)",
-      "action": "Đối chiếu danh sách thật (đã gửi 12/15 khách!), viết sẵn 3 email cá nhân hóa cho #11–#13 + mẫu follow-up đúng mốc 72h cho #1–#5 → outputs/day2/06_peaceful_soul_ready_to_send_outreach.md.",
-      "quotaSnapshot": "Google AI Pro ~59% | Cloud $0 LIVE (1/150 req)",
       "costUsd": 0
     }
   ],
