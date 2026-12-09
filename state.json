@@ -10,7 +10,7 @@
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-12-09T11:14:00+07:00",
+    "lastUpdated": "2026-12-10T01:13:20+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -49,7 +49,7 @@
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-12-09T11:14:00+07:00"
+      "lastChecked": "2026-12-10T01:13:20+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -238,7 +238,7 @@
           "title": "Morning Briefing Day 1 + Dựng bộ khung 20h + Kiểm tra Quota",
           "project": "Hệ thống AI Ops",
           "engine": "Antigravity",
-          "status": "Đã xong",
+          "status": "Đang chạy",
           "eta": "01:30 VN (Đã xong)",
           "outputPath": "outputs/day1/01_morning_briefing_day1.md",
           "summary": "Hoàn tất state.json, dashboard.html, Cloud $0 runner, Morning Briefing ($0 chi phí)."
@@ -280,7 +280,7 @@
           "title": "Faith & Peace Kit: Lịch 7 ngày Pinterest/Shorts + Copy bán Bundle $12",
           "project": "Faith & Peace 5-Day Kit",
           "engine": "Cloud $0",
-          "status": "Đang chạy",
+          "status": "Sắp chạy",
           "eta": "12:00 VN",
           "outputPath": "outputs/day1/06_faith_peace_7day_calendar_and_bundle.md",
           "summary": "Đã hoàn thành sớm (Never-Stop): Lịch 7 ngày Pinterest/Shorts chuẩn văn hóa Mỹ + Trang bán gói Bundle  (tăng AOV gấp 3)."
@@ -1429,6 +1429,14 @@
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-10T01:13:20+07:00",
+      "runner": "Cloud $0",
+      "block": "00:00-01:30",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-12-09T11:14:00+07:00",
       "runner": "Cloud $0",
       "block": "09:00-12:00",
@@ -1738,14 +1746,6 @@
       "block": "Block 6 (15:00–18:30)",
       "action": "Tiếp quản mượt từ state.json, xuất trọn bộ 5 gói dịch vụ Sửa Web & Tự Động Hóa n8n/Shopify ($50/$99/$150/$250/tuần) + ranh giới chống phình scope + 3 mẫu nâng đơn → outputs/day4/03_sua_web_5_goi_tu_dong_hoa_productized.md.",
       "quotaSnapshot": "Google AI Pro ~49% | Cloud $0 LIVE (1/150 req)",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T16:18:30+07:00",
-      "runner": "Antigravity",
-      "block": "Handoff → New Chat",
-      "action": "Tạm dừng sạch lịch báo cáo 5p ở hội thoại cũ & lưu trọn bộ bàn giao vào state.json để mở hội thoại mới siêu nhẹ token.",
-      "quotaSnapshot": "Google AI Pro ~50% | Cloud $0 LIVE (99%)",
       "costUsd": 0
     }
   ],
