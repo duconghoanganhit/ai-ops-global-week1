@@ -11,7 +11,7 @@ window.__AI_OPS_STATE__ = {
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-12-10T01:13:20+07:00",
+    "lastUpdated": "2026-12-10T14:48:36+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -50,7 +50,7 @@ window.__AI_OPS_STATE__ = {
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-12-10T01:13:20+07:00"
+      "lastChecked": "2026-12-10T14:48:36+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -239,7 +239,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Morning Briefing Day 1 + Dựng bộ khung 20h + Kiểm tra Quota",
           "project": "Hệ thống AI Ops",
           "engine": "Antigravity",
-          "status": "Đang chạy",
+          "status": "Đã xong",
           "eta": "01:30 VN (Đã xong)",
           "outputPath": "outputs/day1/01_morning_briefing_day1.md",
           "summary": "Hoàn tất state.json, dashboard.html, Cloud $0 runner, Morning Briefing ($0 chi phí)."
@@ -281,7 +281,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Faith & Peace Kit: Lịch 7 ngày Pinterest/Shorts + Copy bán Bundle $12",
           "project": "Faith & Peace 5-Day Kit",
           "engine": "Cloud $0",
-          "status": "Sắp chạy",
+          "status": "Đã xong",
           "eta": "12:00 VN",
           "outputPath": "outputs/day1/06_faith_peace_7day_calendar_and_bundle.md",
           "summary": "Đã hoàn thành sớm (Never-Stop): Lịch 7 ngày Pinterest/Shorts chuẩn văn hóa Mỹ + Trang bán gói Bundle  (tăng AOV gấp 3)."
@@ -295,7 +295,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Anh Dev Quick-Fix: Checklist Audit Shopify 3p + Gói DM Black Friday",
           "project": "Anh Dev Quick-Fix USD",
           "engine": "Antigravity",
-          "status": "Sắp chạy",
+          "status": "Đang chạy",
           "eta": "15:00 VN",
           "outputPath": "outputs/day1/10_dev_black_friday_outreach_and_audit_samples.md",
           "summary": "Đang chạy Block 5: Đã xuất 3 bài LinkedIn/X/IndieHackers + 3 micro-case + SOP giao việc 60 phút chốt ; đồng bộ bản vá Cloud  lên GitHub."
@@ -1430,6 +1430,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-10T14:48:36+07:00",
+      "runner": "Cloud $0",
+      "block": "12:00-15:00",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-12-10T01:13:20+07:00",
       "runner": "Cloud $0",
       "block": "00:00-01:30",
@@ -1739,14 +1747,6 @@ window.__AI_OPS_STATE__ = {
       "block": "Block 6 (15:00–18:30)",
       "action": "Hoàn tất Blueprint Tập 6 YouTube Sử Ngủ (Hadrian's Wall 128 AD · ~1783 từ + 10 Prompt chiaroscuro + SEO) → outputs/day4/01_youtube_su_ngu_ep06_hadrian_wall.md; nạp thêm 5 task chốt đơn & render vào cloudQueue.",
       "quotaSnapshot": "Google AI Pro ~47% | Cloud $0 LIVE (1/150 req)",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T16:21:00+07:00",
-      "runner": "Antigravity (Chiều #12 · New Chat)",
-      "block": "Block 6 (15:00–18:30)",
-      "action": "Tiếp quản mượt từ state.json, xuất trọn bộ 5 gói dịch vụ Sửa Web & Tự Động Hóa n8n/Shopify ($50/$99/$150/$250/tuần) + ranh giới chống phình scope + 3 mẫu nâng đơn → outputs/day4/03_sua_web_5_goi_tu_dong_hoa_productized.md.",
-      "quotaSnapshot": "Google AI Pro ~49% | Cloud $0 LIVE (1/150 req)",
       "costUsd": 0
     }
   ],
