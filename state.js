@@ -11,7 +11,7 @@ window.__AI_OPS_STATE__ = {
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-12-10T14:48:36+07:00",
+    "lastUpdated": "2026-12-11T08:03:49+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -50,7 +50,7 @@ window.__AI_OPS_STATE__ = {
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-12-10T14:48:36+07:00"
+      "lastChecked": "2026-12-11T08:03:49+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -267,7 +267,7 @@ window.__AI_OPS_STATE__ = {
           "title": "ProfitPulse Etsy: Bộ bài kéo traffic Ngày 1–3 + Chuẩn hóa Web Demo $0",
           "project": "ProfitPulse Etsy",
           "engine": "Cloud $0",
-          "status": "Đã xong",
+          "status": "Đang chạy",
           "eta": "09:00 VN",
           "outputPath": "outputs/day1/05_profitpulse_pinterest_and_email_funnel.md",
           "summary": "Đã hoàn thành sớm (Never-Stop): 5 bộ Pinterest Pin copy + 3 Email Workflow Gumroad UPGRADE20 sẵn sàng copy-paste."
@@ -295,7 +295,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Anh Dev Quick-Fix: Checklist Audit Shopify 3p + Gói DM Black Friday",
           "project": "Anh Dev Quick-Fix USD",
           "engine": "Antigravity",
-          "status": "Đang chạy",
+          "status": "Sắp chạy",
           "eta": "15:00 VN",
           "outputPath": "outputs/day1/10_dev_black_friday_outreach_and_audit_samples.md",
           "summary": "Đang chạy Block 5: Đã xuất 3 bài LinkedIn/X/IndieHackers + 3 micro-case + SOP giao việc 60 phút chốt ; đồng bộ bản vá Cloud  lên GitHub."
@@ -1430,6 +1430,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-11T08:03:49+07:00",
+      "runner": "Cloud $0",
+      "block": "05:30-09:00",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-12-10T14:48:36+07:00",
       "runner": "Cloud $0",
       "block": "12:00-15:00",
@@ -1739,14 +1747,6 @@ window.__AI_OPS_STATE__ = {
       "block": "Block 6 (15:00–18:30)",
       "action": "Xuất Bộ chốt đơn nhanh Nhạc Ngủ ($99/$199): 5 mẫu xử lý từ chối + Giấy phép thương mại + Mẫu hóa đơn/bàn giao USD → outputs/day4/05_peaceful_soul_closing_and_licensing_kit.md.",
       "quotaSnapshot": "Google AI Pro ~45% | Cloud $0 LIVE (1/150 req)",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-23T16:28:15+07:00",
-      "runner": "Antigravity (Chiều #13)",
-      "block": "Block 6 (15:00–18:30)",
-      "action": "Hoàn tất Blueprint Tập 6 YouTube Sử Ngủ (Hadrian's Wall 128 AD · ~1783 từ + 10 Prompt chiaroscuro + SEO) → outputs/day4/01_youtube_su_ngu_ep06_hadrian_wall.md; nạp thêm 5 task chốt đơn & render vào cloudQueue.",
-      "quotaSnapshot": "Google AI Pro ~47% | Cloud $0 LIVE (1/150 req)",
       "costUsd": 0
     }
   ],
