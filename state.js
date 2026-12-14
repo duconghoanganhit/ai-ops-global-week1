@@ -11,7 +11,7 @@ window.__AI_OPS_STATE__ = {
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-12-13T07:52:39+07:00",
+    "lastUpdated": "2026-12-14T13:55:39+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -50,7 +50,7 @@ window.__AI_OPS_STATE__ = {
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-12-13T07:52:39+07:00"
+      "lastChecked": "2026-12-14T13:55:39+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -267,7 +267,7 @@ window.__AI_OPS_STATE__ = {
           "title": "ProfitPulse Etsy: Bộ bài kéo traffic Ngày 1–3 + Chuẩn hóa Web Demo $0",
           "project": "ProfitPulse Etsy",
           "engine": "Cloud $0",
-          "status": "Đang chạy",
+          "status": "Đã xong",
           "eta": "09:00 VN",
           "outputPath": "outputs/day1/05_profitpulse_pinterest_and_email_funnel.md",
           "summary": "Đã hoàn thành sớm (Never-Stop): 5 bộ Pinterest Pin copy + 3 Email Workflow Gumroad UPGRADE20 sẵn sàng copy-paste."
@@ -295,7 +295,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Anh Dev Quick-Fix: Checklist Audit Shopify 3p + Gói DM Black Friday",
           "project": "Anh Dev Quick-Fix USD",
           "engine": "Antigravity",
-          "status": "Đã xong",
+          "status": "Đang chạy",
           "eta": "15:00 VN",
           "outputPath": "outputs/day1/10_dev_black_friday_outreach_and_audit_samples.md",
           "summary": "Đang chạy Block 5: Đã xuất 3 bài LinkedIn/X/IndieHackers + 3 micro-case + SOP giao việc 60 phút chốt ; đồng bộ bản vá Cloud  lên GitHub."
@@ -1430,6 +1430,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-14T13:55:39+07:00",
+      "runner": "Cloud $0",
+      "block": "12:00-15:00",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-12-13T07:52:39+07:00",
       "runner": "Cloud $0",
       "block": "05:30-09:00",
@@ -1739,14 +1747,6 @@ window.__AI_OPS_STATE__ = {
       "block": "12:00-15:00",
       "action": "Hoàn tất tự động: Sửa Lỗi Web ($50) — Kịch Bản Biến Comment/Audit Miễn Phí Thành Đơn $50–$99 Trong 5 Phút (Black Friday) → outputs/day4/07_anh_dev_bf_comment_to_paid_playbook.md (1,021 tokens).",
       "quotaSnapshot": "Cloud 99% (1/150 req)",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-24T04:38:39+07:00",
-      "runner": "Cloud $0",
-      "block": "01:30-05:30",
-      "action": "Upstream Gemini API tạm nghẽn (404) trên toàn chuỗi fallback — đã bỏ qua an toàn để vẫn deploy Dashboard và tự thử lại sau 30p.",
-      "quotaSnapshot": "Cloud 100% (0/150 req)",
       "costUsd": 0
     }
   ],
