@@ -11,7 +11,7 @@ window.__AI_OPS_STATE__ = {
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-12-17T03:13:09+07:00",
+    "lastUpdated": "2026-12-17T08:30:18+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -50,7 +50,7 @@ window.__AI_OPS_STATE__ = {
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-12-17T03:13:09+07:00"
+      "lastChecked": "2026-12-17T08:30:18+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -253,7 +253,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Sleepless Roman Ep 02 Full Blueprint + Peaceful Soul Outreach Batch",
           "project": "Sleepless Roman History / Peaceful Soul",
           "engine": "Antigravity",
-          "status": "Đang chạy",
+          "status": "Đã xong",
           "eta": "05:30 VN",
           "outputPath": "outputs/day1/08_sleepless_roman_ep03_full_script.md",
           "summary": "ĐÃ XONG CẢ TẬP 2 (1,820 từ) & TẬP 3 FULL SCRIPT (1,860 từ + SEO + 10 Prompt ảnh) cho Sleepless Roman History. Tiếp: QA tuân thủ pháp lý/ngôn ngữ bản địa Day 1."
@@ -267,7 +267,7 @@ window.__AI_OPS_STATE__ = {
           "title": "ProfitPulse Etsy: Bộ bài kéo traffic Ngày 1–3 + Chuẩn hóa Web Demo $0",
           "project": "ProfitPulse Etsy",
           "engine": "Cloud $0",
-          "status": "Đã xong",
+          "status": "Đang chạy",
           "eta": "09:00 VN",
           "outputPath": "outputs/day1/05_profitpulse_pinterest_and_email_funnel.md",
           "summary": "Đã hoàn thành sớm (Never-Stop): 5 bộ Pinterest Pin copy + 3 Email Workflow Gumroad UPGRADE20 sẵn sàng copy-paste."
@@ -1430,6 +1430,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-17T08:30:18+07:00",
+      "runner": "Cloud $0",
+      "block": "05:30-09:00",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-12-17T03:13:09+07:00",
       "runner": "Cloud $0",
       "block": "01:30-05:30",
@@ -1739,14 +1747,6 @@ window.__AI_OPS_STATE__ = {
       "block": "18:30-20:00",
       "action": "Hoàn tất tự động: Daily Review — Day 4 (2026-11-26) → outputs/day4/99_daily_review_day4.md (1,001 tokens).",
       "quotaSnapshot": "Cloud 99% (2/150 req)",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-26T09:58:27+07:00",
-      "runner": "Cloud $0",
-      "block": "09:00-12:00",
-      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
-      "quotaSnapshot": "Cloud 99% (1/150 req)",
       "costUsd": 0
     }
   ],
