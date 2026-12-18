@@ -11,7 +11,7 @@ window.__AI_OPS_STATE__ = {
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-12-18T18:57:39+07:00",
+    "lastUpdated": "2026-12-19T00:30:53+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -50,7 +50,7 @@ window.__AI_OPS_STATE__ = {
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-12-18T18:57:39+07:00"
+      "lastChecked": "2026-12-19T00:30:53+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -239,7 +239,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Morning Briefing Day 1 + Dựng bộ khung 20h + Kiểm tra Quota",
           "project": "Hệ thống AI Ops",
           "engine": "Antigravity",
-          "status": "Đã xong",
+          "status": "Đang chạy",
           "eta": "01:30 VN (Đã xong)",
           "outputPath": "outputs/day1/01_morning_briefing_day1.md",
           "summary": "Hoàn tất state.json, dashboard.html, Cloud $0 runner, Morning Briefing ($0 chi phí)."
@@ -323,7 +323,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Lượng giá Day 1 + Cập nhật ETA/Quota + Chốt prompt Day 2",
           "project": "Hệ thống AI Ops",
           "engine": "Cloud $0",
-          "status": "Đang chạy",
+          "status": "Sắp chạy",
           "eta": "20:00 VN",
           "outputPath": "outputs/day1/99_daily_review_day1.md",
           "summary": "Đã chuẩn bị sẵn bản Lượng giá Ngày 1 + Briefing Ngày 2 ($0) tại outputs/day1/99_daily_review_day1.md; sẽ chốt số liệu cuối lúc 18:30."
@@ -1430,6 +1430,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-19T00:30:53+07:00",
+      "runner": "Cloud $0",
+      "block": "00:00-01:30",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-12-18T18:57:39+07:00",
       "runner": "Cloud $0",
       "block": "18:30-20:00",
@@ -1737,14 +1745,6 @@ window.__AI_OPS_STATE__ = {
       "time": "2026-11-29T05:54:31+07:00",
       "runner": "Cloud $0",
       "block": "05:30-09:00",
-      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
-      "quotaSnapshot": "Cloud 100% (0/150 req)",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-11-29T00:04:54+07:00",
-      "runner": "Cloud $0",
-      "block": "00:00-01:30",
       "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
       "quotaSnapshot": "Cloud 100% (0/150 req)",
       "costUsd": 0
