@@ -11,7 +11,7 @@ window.__AI_OPS_STATE__ = {
     "activeHoursPerDay": 20,
     "restWindow": "20:00 – 24:00 GMT+7",
     "currentDay": 1,
-    "lastUpdated": "2026-12-25T09:09:33+07:00",
+    "lastUpdated": "2026-12-25T16:19:07+07:00",
     "lastRunner": "Cloud $0 (GitHub Actions)",
     "reportIntervalMinutes": 5,
     "nextCheckAt": "2026-11-23T16:39:30+07:00",
@@ -50,7 +50,7 @@ window.__AI_OPS_STATE__ = {
       "burnRatePerHour": "~2 req / ~12k tokens (cron 30p khi tắt máy)",
       "autoDowngradeThresholdPct": 20,
       "status": "Hoạt động tốt (Hết hàng đợi — chờ nạp task mới)",
-      "lastChecked": "2026-12-25T09:09:33+07:00"
+      "lastChecked": "2026-12-25T16:19:07+07:00"
     },
     "googleAiPro": {
       "provider": "Antigravity (Google AI Pro)",
@@ -281,7 +281,7 @@ window.__AI_OPS_STATE__ = {
           "title": "Faith & Peace Kit: Lịch 7 ngày Pinterest/Shorts + Copy bán Bundle $12",
           "project": "Faith & Peace 5-Day Kit",
           "engine": "Cloud $0",
-          "status": "Đang chạy",
+          "status": "Đã xong",
           "eta": "12:00 VN",
           "outputPath": "outputs/day1/06_faith_peace_7day_calendar_and_bundle.md",
           "summary": "Đã hoàn thành sớm (Never-Stop): Lịch 7 ngày Pinterest/Shorts chuẩn văn hóa Mỹ + Trang bán gói Bundle  (tăng AOV gấp 3)."
@@ -309,7 +309,7 @@ window.__AI_OPS_STATE__ = {
           "title": "QA ngôn ngữ bản địa US + Kiểm tra tuân thủ FTC/YouTube + Nghiên cứu ngách",
           "project": "Toàn hệ thống",
           "engine": "Cloud $0",
-          "status": "Sắp chạy",
+          "status": "Đang chạy",
           "eta": "18:30 VN",
           "outputPath": "outputs/day3/07_reusable_prompt_library_week2.md",
           "summary": "Đã xong kiểm toán QA, tối giản Dashboard giảm >75% chữ & xuất Thư viện 6 Prompt chuẩn tái sử dụng tiết kiệm 35% token."
@@ -1430,6 +1430,14 @@ window.__AI_OPS_STATE__ = {
   },
   "heartbeatLog": [
     {
+      "time": "2026-12-25T16:19:07+07:00",
+      "runner": "Cloud $0",
+      "block": "15:00-18:30",
+      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
+      "quotaSnapshot": "Cloud 100% (0/150 req)",
+      "costUsd": 0
+    },
+    {
       "time": "2026-12-25T09:09:33+07:00",
       "runner": "Cloud $0",
       "block": "09:00-12:00",
@@ -1737,14 +1745,6 @@ window.__AI_OPS_STATE__ = {
       "time": "2026-12-11T08:03:49+07:00",
       "runner": "Cloud $0",
       "block": "05:30-09:00",
-      "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
-      "quotaSnapshot": "Cloud 100% (0/150 req)",
-      "costUsd": 0
-    },
-    {
-      "time": "2026-12-10T14:48:36+07:00",
-      "runner": "Cloud $0",
-      "block": "12:00-15:00",
       "action": "Heartbeat $0: Tất cả task trong cloudQueue đã hoàn thành, lịch và trạng thái đã đồng bộ.",
       "quotaSnapshot": "Cloud 100% (0/150 req)",
       "costUsd": 0
